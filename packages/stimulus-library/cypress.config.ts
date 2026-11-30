@@ -16,6 +16,9 @@ export default defineConfig({
     "www.google-analytics.com",
   ],
   reporter: "dot",
+  // Cypress 16 changed the default keystroke delay from 10ms to 0ms. Keep the
+  // previous pacing so specs that type into debounced controllers behave as before.
+  keystrokeDelay: 10,
   // Bound every command so a wedged spec fails by name instead of hanging the
   // whole run, which previously required force-killing the process.
   defaultCommandTimeout: 10000,
