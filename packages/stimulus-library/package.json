@@ -42,7 +42,7 @@
     "@stimulus-library/utilities": "^1.7.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "cypress": "^16.5.0",
     "fast-glob": "^3.2.12",
     "lerna": "^10.1.3",
